@@ -1,0 +1,102 @@
+/* HeroGallery Component Styles - 100% matched to reference site */
+
+._Zndiww {
+  position: relative;
+  margin-bottom: 48px;
+}
+
+._DPzomV {
+  display: grid;
+  grid-template-columns: 35fr 17fr 17fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 8px;
+  aspect-ratio: 1120 / 494;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+._toiEJx {
+  position: relative;
+  overflow: hidden;
+  background: #eee;
+  border: none;
+  padding: 0;
+  display: block;
+  cursor: pointer;
+}
+
+._toiEJx:first-child {
+  grid-row: span 2;
+}
+
+._toiEJx img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: filter .2s ease;
+}
+
+._toiEJx::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0);
+  transition: background .2s ease;
+}
+
+._toiEJx:hover::after {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+._toiEJx:active {
+  transform: scale(.997);
+}
+
+._ujAXFb {
+  position: absolute;
+  right: 24px;
+  bottom: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  border: 1px solid #222;
+  border-radius: 8px;
+  padding: 7px 15px;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: transform .1s, background .15s;
+  cursor: pointer;
+  color: var(--ink);
+}
+
+._ujAXFb:hover {
+  background: var(--grey100);
+}
+
+._ujAXFb:active {
+  transform: scale(.96);
+}
+
+._Ljuvbv {
+  width: 15px;
+  height: 15px;
+  display: inline-block;
+}
+
+/* Media Queries for Hero Gallery */
+@media (max-width: 743px) {
+  ._DPzomV {
+    grid-template-columns: 1fr;
+    grid-template-rows: 280px;
+    height: 280px;
+    aspect-ratio: auto;
+  }
+
+  ._toiEJx:not(:first-child) {
+    display: none;
+  }
+}

@@ -1,0 +1,61 @@
+/* ListingHeader Component Styles - 100% matched to reference site */
+
+._DbxOEt {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 32px 0 18px;
+}
+
+._WQsVLm {
+  font-size: 26px;
+  line-height: 30px;
+  font-weight: 500;
+  letter-spacing: normal;
+  color: var(--ink);
+}
+
+._aZSeca {
+  display: flex;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+._EmrQRK {
+  border: none;
+  background: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background .15s, transform .05s;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+._EmrQRK:hover {
+  background: var(--grey200);
+}
+
+._EmrQRK:active {
+  transform: scale(.96);
+}
+
+._oQmVpq {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+}
+
+._uOQIyx {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+._EmrQRK._nfavct ._oQmVpq {
+  color: var(--rausch);
+}

@@ -1,0 +1,85 @@
+/* Amenities Component Styles - Matched to reference site */
+
+._QZaLue {
+  padding: 48px 0;
+  border-top: 1px solid var(--line-soft);
+}
+
+._XZmvOH {
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 24px;
+}
+
+._TCsYZP {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 24px;
+  margin-bottom: 24px;
+}
+
+._XByKcL {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--ink);
+}
+
+._XByKcL .ico {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+._XByKcL .label {
+  font-size: 16px;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+._LJqhqA .label {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+._XZuuKk {
+  display: inline-block;
+  padding: 13px 23px;
+  border: 1px solid var(--ink);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .16s, transform .08s;
+}
+
+._XZuuKk:hover {
+  background: var(--grey100);
+}
+
+._XZuuKk:active {
+  transform: scale(.96);
+}
+
+/* Responsive */
+@media (max-width: 743px) {
+  ._QZaLue {
+    padding: 32px 0;
+  }
+  
+  ._TCsYZP {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  ._XZuuKk {
+    width: 100%;
+    text-align: center;
+  }
+}

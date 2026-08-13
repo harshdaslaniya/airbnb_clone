@@ -1,0 +1,133 @@
+._JXzroy {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 45;
+  background: #fff;
+  border-bottom: 1px solid var(--line-soft);
+  transform: translateY(-100%);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform .25s ease, opacity .25s ease;
+}
+
+._JXzroy._fTQmRt {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+._Zudfyi {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 80px;
+  height: 66.8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+._hCwPJL {
+  display: flex;
+  gap: 4px;
+}
+
+._hCwPJL a {
+  font-size: 14px;
+  font-weight: 500;
+  padding: 22px 8px;
+  position: relative;
+  color: #222;
+}
+
+._hCwPJL a:hover {
+  color: #000;
+}
+
+._hCwPJL a._KOWlKT::after {
+  content: "";
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 12.5px;
+  height: 1.8px;
+  background: #222;
+}
+
+._YRQCMM {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+._KQgxsf {
+  text-align: right;
+  font-size: 13px;
+  line-height: 1.2;
+}
+
+._aykCAY {
+  font-weight: 500;
+  font-size: 15px;
+}
+
+._FVmwas {
+  color: #222;
+}
+
+._CBhLfH {
+  color: #222;
+  font-size: 13px;
+  margin-top: 1.99px;
+}
+
+._QdaeUh {
+  display: inline-block;
+  width: 10.99px;
+  height: 10.99px;
+  vertical-align: -1.5px;
+  background: currentColor;
+  -webkit-mask: no-repeat center / contain;
+  mask: no-repeat center / contain;
+  -webkit-mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 2l4 9 10 1-7.5 6.5L25 29l-9-5-9 5 2.5-10.5L2 12l10-1z'/></svg>");
+  mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 2l4 9 10 1-7.5 6.5L25 29l-9-5-9 5 2.5-10.5L2 12l10-1z'/></svg>");
+}
+
+._NhmiWB {
+  border: none;
+  color: #fff;
+  background: var(--reserve);
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 999px;
+  padding: 0 24px;
+  height: 48px;
+  transition: filter .15s, transform .05s;
+}
+
+._NhmiWB:hover {
+  background: var(--reserve-hover);
+}
+
+._NhmiWB:active {
+  transform: scale(.985);
+}
+
+._jCniyC {
+  height: 40px;
+  font-size: 14px;
+  padding: 0 20px;
+}
+
+@media (max-width: 1128px) {
+  ._Zudfyi {
+    padding: 0 40px;
+  }
+}
+
+@media (max-width: 743px) {
+  ._Zudfyi {
+    padding: 0 24px;
+  }
+}

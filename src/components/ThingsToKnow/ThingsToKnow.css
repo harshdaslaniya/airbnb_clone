@@ -1,0 +1,43 @@
+/* Things To Know Component Styles — Matched 1:1 */
+
+._qYvLOs {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 32px;
+}
+
+._BTCYex .ico {
+  width: 24px;
+  height: 24px;
+  color: #222222;
+  margin-bottom: 18px;
+}
+
+._BTCYex ._JwWFHq {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 14px;
+  color: var(--ink);
+}
+
+._BTCYex p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 8px;
+  color: var(--ink);
+}
+
+._BTCYex ._pKwVzP {
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: underline;
+  color: #222222;
+  cursor: pointer;
+}
+
+@media (max-width: 1128px) {
+  ._qYvLOs {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}

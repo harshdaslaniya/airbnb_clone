@@ -1,0 +1,200 @@
+/* ListingCalendar.css */
+
+._QZaLue {
+  padding: 48px 0;
+  border-top: 1px solid var(--line-soft);
+}
+
+._zAWnNQ {
+  margin-bottom: 24px;
+}
+
+._zAWnNQ ._JwWFHq {
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+
+._zAWnNQ ._joNbzi {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+._jjUQkB {
+  position: relative;
+  display: flex;
+  gap: 32px;
+  margin-bottom: 16px;
+}
+
+._VXHyjS {
+  position: absolute;
+  top: 10px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  z-index: 10;
+  padding: 0 16px;
+}
+
+._VXHyjS button {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--ink);
+}
+
+._VXHyjS button:hover {
+  background: var(--grey100);
+}
+
+._VXHyjS button .ico {
+  width: 12px;
+  height: 12px;
+}
+
+._DSpFpO {
+  flex: 1;
+}
+
+._JyICyg {
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 24px;
+  padding-top: 16px;
+  color: var(--ink);
+}
+
+._FnrmaC {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+._eeeBPf {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  row-gap: 4px;
+  column-gap: 0;
+}
+
+._UHweot {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+._UHweot:hover:not(._cvZNKV):not(._FXEbnd) {
+  border: 1px solid var(--ink);
+}
+
+._cvZNKV {
+  cursor: default;
+}
+
+._FXEbnd {
+  color: #dddddd;
+  text-decoration: line-through;
+  cursor: default;
+}
+
+._gTtWjP {
+  background-color: var(--ink);
+  color: #fff;
+  border-radius: 50%;
+}
+
+._ifYNOn {
+  background-color: var(--ink);
+  color: #fff;
+  border-radius: 50%;
+}
+
+/* In between dates */
+._lIMKSn {
+  background-color: var(--grey100);
+  border-radius: 0;
+}
+
+/* Connect the start and end to the selected region visually */
+._gTtWjP::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 50%;
+  background: var(--grey100);
+  z-index: -1;
+}
+
+._ifYNOn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 50%;
+  background: var(--grey100);
+  z-index: -1;
+}
+
+._pWGlTJ {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+  padding-top: 16px;
+}
+
+._ZjQoRK {
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+}
+
+._WKAkzo {
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: underline;
+  background: none;
+  border: none;
+  color: var(--ink);
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+._WKAkzo:hover {
+  background: var(--grey100);
+}
+
+/* Responsive */
+@media (max-width: 743px) {
+  ._jjUQkB {
+    flex-direction: column;
+  }
+  ._DSpFpO:nth-child(3) {
+    display: none;
+  }
+}

@@ -1,0 +1,307 @@
+/* Reviews Component Styles — Matched 1:1 to Reference Site */
+
+._WNEjqG {
+  padding: 48px 0;
+  border-top: 1px solid var(--line-soft);
+}
+
+._WNEjqG:first-child {
+  border-top: none;
+}
+
+/* 1. Guest Favourite Banner */
+._mXHiZG {
+  text-align: center;
+  padding: 8px 0 40px;
+}
+
+._IPHKNm {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+._IPHKNm img {
+  height: 110px;
+}
+
+._acYbbH {
+  font-size: 100px;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+._MJJFdY {
+  font-size: 22px;
+  font-weight: 500;
+  margin-top: 8px;
+  color: var(--ink);
+}
+
+._dVnTwq {
+  font-size: 15px;
+  max-width: 420px;
+  margin: 8px auto 0;
+  line-height: 1.35;
+  color: var(--muted);
+}
+
+._cOOOjN {
+  margin-top: 14px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: underline;
+  background: none;
+  border: none;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+/* 2. Rating Breakdown & Category Ratings */
+._AiEzWi {
+  display: grid;
+  grid-template-columns: 1.4fr repeat(6, 1fr);
+  gap: 0;
+  padding: 8px 0 40px;
+}
+
+._ygNjbZ {
+  padding: 0 24px;
+}
+
+._ygNjbZ+._ygNjbZ {
+  border-left: 1px solid var(--line);
+}
+
+._ygNjbZ ._GpOufr {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 12px;
+  color: var(--ink);
+}
+
+._pWibpC {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+._KehdAH {
+  display: grid;
+  grid-template-columns: 8px 1fr;
+  gap: 10px;
+  align-items: center;
+}
+
+._KehdAH ._XNAevj {
+  font-size: 12px;
+  color: #222222;
+  font-weight: 500;
+}
+
+._qsXuOf {
+  height: 4px;
+  background: var(--line-soft);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+._yIfKfd {
+  height: 100%;
+  background: #222222;
+}
+
+._ygNjbZ ._kkCObW {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: var(--ink);
+}
+
+._ygNjbZ .ico {
+  width: 32px;
+  height: 32px;
+  color: #222222;
+}
+
+/* 3. Filter Chips */
+._rDgNVk {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 4px 0 30px;
+  scrollbar-width: none;
+}
+
+._rDgNVk::-webkit-scrollbar {
+  display: none;
+}
+
+._fghUgF {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 13px 18px 13px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  background: #ffffff;
+  color: var(--ink);
+  transition: border-color 0.15s, background-color 0.15s;
+}
+
+._fghUgF:hover {
+  background: var(--grey100);
+}
+
+._fghUgF ._WevcZP {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
+._fghUgF ._nrzMKB {
+  color: var(--muted2);
+  font-weight: 400;
+}
+
+/* 4. Reviews Grid */
+._RRsDBp {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px 80px;
+  padding-bottom: 40px;
+}
+
+._OxFhJw .head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+._nCtqsh {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+._VlFmUV {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+._OxFhJw ._ZWkpdw {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+._OxFhJw ._PjSQBI {
+  font-size: 13px;
+  color: var(--muted2);
+}
+
+._TjrxaG {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: var(--ink);
+}
+
+._TjrxaG ._XJKtyD {
+  display: flex;
+  gap: 1px;
+  color: var(--ink);
+}
+
+._TjrxaG ._XJKtyD span {
+  width: 10px;
+  height: 10px;
+  display: inline-block;
+}
+
+._CfRTjD {
+  font-size: 15px;
+  line-height: 1.4;
+  white-space: pre-line;
+  color: var(--ink);
+}
+
+._CfRTjD._kfKUOt {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+._lQlyVc {
+  background: none;
+  border: none;
+  padding: 0;
+  margin-top: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: underline;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+/* 5. Show All Reviews Button */
+._XZuuKk {
+  border: 1px solid #222222;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 13px 23px;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--ink);
+  transition: background 0.15s, transform 0.05s;
+  cursor: pointer;
+}
+
+._XZuuKk:hover {
+  background: var(--grey100);
+}
+
+._XZuuKk:active {
+  transform: scale(0.98);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1128px) {
+  ._AiEzWi {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  ._ygNjbZ {
+    border-left: none !important;
+    padding: 10px 0;
+  }
+
+  ._RRsDBp {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 743px) {
+  ._AiEzWi {
+    grid-template-columns: 1fr;
+  }
+}

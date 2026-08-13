@@ -1,0 +1,81 @@
+/* Description section — matches reference site exactly */
+
+/* Container */
+._YidPyi {
+  padding: 26px 0 32px;
+}
+
+/* Description paragraph base styles */
+._YidPyi p {
+  font-size: 16px;
+  line-height: 1.5;
+  white-space: pre-line;
+  color: var(--ink);
+  margin: 0;
+}
+
+/* Truncated state — applied via ._kfKUOt class */
+._YidPyi ._kfKUOt {
+  max-height: 6.2em;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(#000 62%, transparent);
+  mask-image: linear-gradient(#000 62%, transparent);
+}
+
+/* Translation notice */
+._yWMtoE {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--grey100);
+  border-radius: 12px;
+  padding: 16px 18px;
+  font-size: 14px;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+._yWMtoE a {
+  text-decoration: underline;
+  font-weight: 500;
+  color: #222;
+}
+
+._yWMtoE a:hover {
+  color: var(--ink);
+}
+
+/* Show more / Show less button */
+._yWwrkC {
+  background: none;
+  border: none;
+  padding: 0;
+  margin-top: 14px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #222;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+._yWwrkC:hover {
+  color: var(--ink);
+}
+
+._yWwrkC:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Icon inside Show more */
+._yWwrkC ._VUbbfz {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}

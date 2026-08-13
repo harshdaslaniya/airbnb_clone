@@ -1,0 +1,145 @@
+/* AmenitiesModal.css */
+
+._AmModal {
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+._AmModalContent {
+  width: 100%;
+  max-width: 780px;
+  max-height: 100%;
+  height: 100%;
+  background: #fff;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.28);
+  animation: _AmModalEnter 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (min-width: 744px) {
+  ._AmModalContent {
+    height: auto;
+    max-height: calc(100vh - 80px);
+    margin: 40px auto;
+  }
+}
+
+@keyframes _AmModalEnter {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+._TCWfOg {
+  display: flex;
+  align-items: center;
+  min-height: 64px;
+  padding: 0 24px;
+  border-bottom: 1px solid transparent; /* Header border might only show on scroll */
+}
+
+._bNHEUf {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: #222222;
+  cursor: pointer;
+  margin-left: -8px;
+}
+
+._bNHEUf:hover {
+  background: #f7f7f7;
+}
+
+._EpiBQR {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 24px;
+}
+
+._AmTitle {
+  font-size: 26px;
+  font-weight: 600;
+  color: #222222;
+  margin-bottom: 32px;
+}
+
+._AmSection {
+  margin-bottom: 32px;
+}
+
+._AmSection:not(:last-child) {
+  border-bottom: 1px solid #dddddd;
+  padding-bottom: 32px;
+}
+
+._AmSectionTitle {
+  font-size: 18px;
+  font-weight: 500;
+  color: #222222;
+  margin-bottom: 24px;
+}
+
+._AmList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+._gmngIQ {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #222222;
+}
+
+._gmngIQ .ico {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+._gmngIQ .label {
+  font-size: 16px;
+  line-height: 1.25;
+}
+
+._LJqhqA .label {
+  text-decoration: line-through;
+  color: #717171;
+}
+
+@media (max-width: 743px) {
+  ._AmModalContent {
+    border-radius: 0;
+    max-width: 100%;
+    animation: _AmModalEnterMobile 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+@keyframes _AmModalEnterMobile {
+  from {
+    transform: translateY(100vh);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
