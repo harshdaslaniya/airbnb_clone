@@ -6,6 +6,18 @@ export default function PhotoTourModal({ isOpen, onClose, onSelectImage, onShowT
   const tourScrollRef = useRef(null);
   const photoTour = listingData.photoTour;
 
+  
+  useEffect(() => {
+    if (isOpen) {
+      document.documentElement.classList.add('_lb-open');
+    } else {
+      document.documentElement.classList.remove('_lb-open');
+    }
+    return () => {
+      document.documentElement.classList.remove('_lb-open');
+    };
+  }, [isOpen]);
+  
   useEffect(() => {
     const handleKeyDown = (e) => {
       if (isOpen && e.key === 'Escape') {
@@ -123,7 +135,7 @@ export default function PhotoTourModal({ isOpen, onClose, onSelectImage, onShowT
                 onClick={() => handleCategoryClick(cat.id)}
               >
                 <img loading="lazy" alt="" src={cat.thumb} />
-                <span className="_tAbhrW">{cat.label}</span>
+                <span className="_tAbhrWe">{cat.label}</span>
               </button>
             ))}
           </nav>

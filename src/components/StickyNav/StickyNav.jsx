@@ -1,9 +1,15 @@
 import React, { useState, useEffect } from 'react';
 import './StickyNav.css';
 
-export default function StickyNav() {
+export default function StickyNav({ onShowToast }) {
   const [isVisible, setIsVisible] = useState(false);
   const [activeTab, setActiveTab] = useState('photos');
+
+  const handleReserve = () => {
+    if (onShowToast) {
+      onShowToast("You won't be charged yet");
+    }
+  };
 
   useEffect(() => {
     const handleScroll = () => {
@@ -98,7 +104,7 @@ export default function StickyNav() {
               <span className="sn-reviews">19 reviews</span>
             </div>
           </div>
-          <button className="_NhmiWB _jCniyC" type="button">
+          <button className="_NhmiWB _jCniyC" type="button" onClick={handleReserve}>
             Reserve
           </button>
         </div>

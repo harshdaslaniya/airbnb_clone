@@ -1,7 +1,13 @@
 import React from 'react';
 import './BookingCard.css';
 
-export default function BookingCard() {
+export default function BookingCard({ onShowToast }) {
+  const handleReserve = () => {
+    if (onShowToast) {
+      onShowToast("You won't be charged yet");
+    }
+  };
+
   return (
     <aside className="_iJTxKe">
       <div className="_bUsxCi" id="bookingSticky">
@@ -11,7 +17,7 @@ export default function BookingCard() {
             Get 10% off your next stay.<br />
             <a href="#">Terms apply</a>
           </div>
-          <button className="_Spojam" type="button">
+          <button className="_Spojam" type="button" onClick={() => onShowToast && onShowToast('Discount claimed!')}>
             Claim
           </button>
         </div>
@@ -67,7 +73,7 @@ export default function BookingCard() {
           <div className="_MMdioP">
             Free cancellation before <b>17 October</b>
           </div>
-          <button className="_NhmiWB _YkNyTO" type="button" id="reserveBtn">
+          <button className="_NhmiWB _YkNyTO" type="button" id="reserveBtn" onClick={handleReserve}>
             Reserve
           </button>
           <div className="_mtuwgH">You won't be charged yet</div>

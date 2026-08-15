@@ -336,7 +336,7 @@ Featuring a private Jacuzzi, contemporary interior decor, air-conditioned rooms,
                 tenure: "4 years on Airbnb",
                 rating: 5,
                 date: "May 2026",
-                comment: "We had an amazing stay at this property in Goa! The entire home was spotless and exceptionally well-maintained, making us feel comfortable from the moment we arrived. The cleanliness standards were truly impressive, with every corner of the house looking fresh and pristine. The highlight of our stay was definitely the jacuzzi. It was clean, well-kept, and the perfect place to relax after a day of exploring Goa. It added a luxurious touch to our vacation. The property was exactly as described, well-equipped, and offered a peaceful atmosphere. We would highly recommend this place to anyone looking for a comfortable, clean, and relaxing stay in Goa. Looking forward to visiting again!",
+                comment: "We had an amazing stay at this property in Goa! The entire home was spotless and exceptionally well-maintained, making us feel comfortable from the moment we arrived. The cleanliness standards were truly impressive, with every corner of the house looking fresh and pristine. \nThe highlight of our stay was definitely the jacuzzi. It was clean, well-kept, and the perfect place to relax after a day of exploring Goa. It added a luxurious touch to our vacation  and made our experience even more memorable. \nThe property was exactly as described, well-equipped, and offered a peaceful atmosphere. We would highly recommend this place to anyone looking for a comfortable, clean, and relaxing stay in Goa. Looking forward to visiting again!",
                 avatar: null,
                 letterStyle: { background: "rgb(239, 234, 247)", color: "rgb(139, 111, 196)" }
             },
@@ -364,125 +364,120 @@ Featuring a private Jacuzzi, contemporary interior decor, air-conditioned rooms,
         city: "Candolim",
         state: "Goa",
         country: "India",
-        description: "Exact location provided after booking."
+        exactLocationNotice: "Exact location will be provided after booking.",
+        neighbourhoodTitle: "Neighbourhood highlights",
+        neighbourhoodDescription: "Located in the heart of Candolim, Amor de Goa offers a peaceful stay with easy access to beaches, cafés, and popular attractions."
     },
     hostProfile: {
-        name: "Mirashya",
+        name: "Mirashya Homes",
+        badge: "Host",
         avatar: "/assets/images/avatars/host.jpeg",
-        joinedDate: "Joined in February 2024",
-        superhost: true,
         stats: {
-            reviews: 19,
-            rating: 4.95,
-            yearsHosting: 1
+            reviews: "1,463",
+            rating: "4.68★",
+            yearsHosting: "2"
         },
-        description: "Your Go-to Guy in Goa! A professional travel consultant specializing in Goa getaways! Looking for tips on the finest properties to stay, most happening places to explore, and the hidden gems to uncover in Goa? Look no further! I am here to help you turn your Goa trip into an unforgettable experience! Message me right away!",
-        coHosts: [
-            { name: "Vaibhav", avatar: "/assets/images/avatars/cohost1.jpeg" },
-            { name: "Mirashya Homes", avatar: "/assets/images/avatars/cohost2.jpeg" }
+        highlights: [
+            {
+                text: "Born in the 80s"
+            },
+            {
+                text: "Where I went to school: NICMAR GOA"
+            }
         ],
-        details: {
-            born: "Born in the 90s",
-            work: "Travel Consultant",
-            speaks: "English and Hindi",
-            lives: "Delhi, India"
-        },
+        coHosts: [
+            { name: "Sharath", avatar: "/assets/images/avatars/co1.jpg" },
+            { name: "Aman Dev Pahwa", avatar: "/assets/images/avatars/co2.jpg" },
+            { name: "Maria Karen Priyanka", avatar: "/assets/images/avatars/co3.jpg" },
+            { name: "Simran", avatar: "/assets/images/avatars/rev5.jpeg" },
+            { name: "Pallavi", avatar: "/assets/images/avatars/rev1.jpeg" },
+            { name: "Sanyukta", avatar: "/assets/images/avatars/rev2.jpeg" },
+            { name: "Shruti", initial: "S", bg: "rgb(253, 231, 239)", color: "rgb(212, 53, 110)" },
+            { name: "Amisha", initial: "A", bg: "rgb(231, 240, 253)", color: "rgb(58, 110, 204)" }
+        ],
         responseRate: "100%",
-        responseTime: "within an hour"
+        responseTime: "within an hour",
+        securityNotice: "To help protect your payment, always use Airbnb to send money and communicate with hosts."
     },
     thingsToKnow: {
+        cancellationPolicy: [
+            "Free cancellation before 17 October. Cancel before check-in on 18 October for a partial refund.",
+            "Review this host’s full policy for details."
+        ],
         houseRules: [
-            "Check-in after 14:00",
-            "Checkout before 11:00",
+            "Check-in after 2:00\u2009pm",
+            "Checkout before 11:00\u2009am",
             "3 guests maximum"
         ],
         safetyAndProperty: [
             "Carbon monoxide alarm not reported",
-            "Smoke alarm not reported"
-        ],
-        cancellationPolicy: [
-            "Add your trip dates to get the cancellation details for this stay."
+            "Smoke alarm not reported",
+            "Exterior security cameras on property"
         ]
     },
     moreStaysNearby: [
         {
             id: "msn-1",
-            image: "/assets/images/similar/similar-1.jpeg",
-            title: "Apartment in Candolim",
-            rating: "4.95",
-            distance: "23 kilometres away",
-            dates: "14–19 May",
-            price: "₹3,428",
+            image: "/assets/images/similar/s1.jpeg",
+            title: "Beautiful Studio with a view to die for",
+            rating: "4.91",
+            price: "₹23,600",
             period: "night"
         },
         {
             id: "msn-2",
-            image: "/assets/images/similar/similar-2.jpeg",
-            title: "Flat in Candolim",
-            rating: "4.86",
-            distance: "24 kilometres away",
-            dates: "13–18 May",
-            price: "₹3,097",
+            image: "/assets/images/similar/s2.jpeg",
+            title: "NAQAB - 1bhk with private pool",
+            rating: "4.95",
+            price: "₹42,218",
             period: "night"
         },
         {
             id: "msn-3",
-            image: "/assets/images/similar/similar-3.jpeg",
-            title: "Apartment in Candolim",
-            rating: "4.9",
-            distance: "23 kilometres away",
-            dates: "27 Jun – 2 Jul",
-            price: "₹1,539",
+            image: "/assets/images/similar/s3.jpeg",
+            title: "Greentique Luxury Flat with plunge pool, Calangute",
+            rating: "4.94",
+            price: "₹44,506",
             period: "night"
         },
         {
             id: "msn-4",
-            image: "/assets/images/similar/similar-4.jpeg",
-            title: "Flat in Candolim",
-            rating: "4.74",
-            distance: "24 kilometres away",
-            dates: "10–15 May",
-            price: "₹2,500",
+            image: "/assets/images/similar/s4.jpeg",
+            title: "The Tropical Studio | 5 mins to Beach",
+            rating: "4.96",
+            price: "₹22,824",
             period: "night"
         },
         {
             id: "msn-5",
-            image: "/assets/images/similar/similar-5.jpeg",
-            title: "Flat in Siolim",
-            rating: "4.86",
-            distance: "34 kilometres away",
-            dates: "22–27 Jun",
-            price: "₹2,096",
+            image: "/assets/images/similar/s5.jpeg",
+            title: "Luxury Casa Bella 1BHK with plunge pool, Calangute",
+            rating: "4.95",
+            price: "₹39,942",
             period: "night"
         },
         {
             id: "msn-6",
-            image: "/assets/images/similar/similar-6.jpeg",
-            title: "Villa in Candolim",
+            image: "/assets/images/similar/s6.jpeg",
+            title: "Kanso by Earthen Window | Jacuzzi | Terrace | Pool",
             rating: "5.0",
-            distance: "22 kilometres away",
-            dates: "9–14 Jun",
-            price: "₹19,000",
+            price: "₹45,648",
             period: "night"
         },
         {
             id: "msn-7",
-            image: "/assets/images/similar/similar-7.jpeg",
-            title: "Serviced apartment in Candolim",
-            rating: "4.71",
-            distance: "24 kilometres away",
-            dates: "12–17 May",
-            price: "₹2,298",
+            image: "/assets/images/similar/s2.jpeg",
+            title: "Luxury Apt | Private Pool | 6 Mins from Beach",
+            rating: "4.93",
+            price: "₹48,786",
             period: "night"
         },
         {
             id: "msn-8",
-            image: "/assets/images/similar/similar-8.jpeg",
-            title: "Flat in Candolim",
-            rating: "5.0",
-            distance: "23 kilometres away",
-            dates: "13–18 May",
-            price: "₹2,423",
+            image: "/assets/images/similar/s4.jpeg",
+            title: "Serendipity Cottage - Calm Stay in Calangute-Baga.",
+            rating: "4.92",
+            price: "₹22,824",
             period: "night"
         }
     ]

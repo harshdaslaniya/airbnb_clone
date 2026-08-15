@@ -7,30 +7,37 @@ export default function AmenitiesModal({ isOpen, onClose }) {
     const handleEsc = (e) => {
       if (e.key === 'Escape') onClose();
     };
-    if (isOpen) window.addEventListener('keydown', handleEsc);
-    return () => window.removeEventListener('keydown', handleEsc);
+    if (isOpen) {
+      window.addEventListener('keydown', handleEsc);
+      document.body.classList.add('_pINcte');
+    } else {
+      document.body.classList.remove('_pINcte');
+    }
+    return () => {
+      window.removeEventListener('keydown', handleEsc);
+      document.body.classList.remove('_pINcte');
+    };
   }, [isOpen, onClose]);
 
   if (!isOpen) return null;
 
   return (
-    <div className="_KpcKWX _PjnNJs _AmModal" onClick={onClose} role="dialog" aria-modal="true">
-      <div className="_AmModalContent" onClick={e => e.stopPropagation()}>
-        <div className="_TCWfOg">
-          <button className="_bNHEUf _ffpbhP" onClick={onClose} aria-label="Close">
+    <div className="_yBjuYG _PjnNJs" onClick={onClose} role="dialog" aria-modal="true" aria-label="What this place offers">
+      <div className="_mdAcnz" onClick={e => e.stopPropagation()}>
+        <div className="_zwFSmY">
+          <button className="_bNHEUf _cqnRCd" onClick={onClose} aria-label="Close">
             <span>
-              <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', fill: 'none', height: '16px', width: '16px', stroke: 'currentColor', strokeWidth: 3, overflow: 'visible' }}>
-                <path d="m6 6 20 20M26 6 6 26" />
+              <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', fill: 'none', height: '100%', width: '100%', stroke: 'currentColor', strokeWidth: 2, strokeLinecap: 'round', strokeLinejoin: 'round', overflow: 'visible' }}>
+                <path d="M6 6L26 26M26 6L6 26" />
               </svg>
             </span>
           </button>
         </div>
-        <div className="_EpiBQR">
-          <div className="_AmModalBody">
-            <h2 className="_AmTitle">What this place offers</h2>
-            <div className="_AmSection">
-              <h3 className="_AmSectionTitle">Bathroom</h3>
-              <div className="_AmList">
+        <div className="_LsDhqL">
+          <h2>What this place offers</h2>
+            <div className="_kxKLYi">
+              <h3>Bathroom</h3>
+              <div>
                 <div className="_gmngIQ">
                   <span className="ico">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'currentColor' }}><path d="M14 27v.2a4 4 0 0 1-3.8 3.8H4v-2h6.15a2 2 0 0 0 1.84-1.84L12 27zM10 1c.54 0 1.07.05 1.58.14l.38.07 17.45 3.65a2 2 0 0 1 1.58 1.79l.01.16v6.38a2 2 0 0 1-1.43 1.91l-.16.04-13.55 2.83 1.76 6.5A2 2 0 0 1 15.87 27l-.18.01h-3.93a2 2 0 0 1-1.88-1.32l-.05-.15-1.88-6.76A9 9 0 0 1 10 1zm5.7 24-1.8-6.62-1.81.38a9 9 0 0 1-1.67.23h-.33L11.76 25zM10 3a7 7 0 1 0 1.32 13.88l.33-.07L29 13.18V6.8L11.54 3.17A7.03 7.03 0 0 0 10 3zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"></path></svg>
@@ -63,9 +70,9 @@ export default function AmenitiesModal({ isOpen, onClose }) {
                 </div>
               </div>
             </div>
-            <div className="_AmSection">
-              <h3 className="_AmSectionTitle">Bedroom and laundry</h3>
-              <div className="_AmList">
+            <div className="_kxKLYi">
+              <h3>Bedroom and laundry</h3>
+              <div>
                 <div className="_gmngIQ">
                   <span className="ico">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'currentColor' }}><path d="M26.29 2a3 3 0 0 1 2.96 2.58c.5 3.56.75 7.37.75 11.42s-.25 7.86-.75 11.42a3 3 0 0 1-2.79 2.57l-.17.01H5.7a3 3 0 0 1-2.96-2.58C2.25 23.86 2 20.05 2 16s.25-7.86.75-11.42a3 3 0 0 1 2.79-2.57L5.7 2zm0 2H5.72a1 1 0 0 0-1 .86A80.6 80.6 0 0 0 4 16c0 3.96.24 7.67.73 11.14a1 1 0 0 0 .87.85l.11.01h20.57a1 1 0 0 0 1-.86c.48-3.47.72-7.18.72-11.14 0-3.96-.24-7.67-.73-11.14A1 1 0 0 0 26.3 4zM16 7a9 9 0 1 1 0 18 9 9 0 0 1 0-18zm-5.84 7.5c-.34 0-.68.02-1.02.07a7 7 0 0 0 13.1 4.58 9.09 9.09 0 0 1-6.9-2.37l-.23-.23a6.97 6.97 0 0 0-4.95-2.05zM16 9a7 7 0 0 0-6.07 3.5h.23c2.26 0 4.44.84 6.12 2.4l.24.24a6.98 6.98 0 0 0 6.4 1.9A7 7 0 0 0 16 9zM7 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"></path></svg>
@@ -110,9 +117,9 @@ export default function AmenitiesModal({ isOpen, onClose }) {
                 </div>
               </div>
             </div>
-            <div className="_AmSection">
-              <h3 className="_AmSectionTitle">Entertainment</h3>
-              <div className="_AmList">
+            <div className="_kxKLYi">
+              <h3>Entertainment</h3>
+              <div>
                 <div className="_gmngIQ">
                   <span className="ico">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'currentColor' }}><path d="M9 29v-2h2v-2H6a5 5 0 0 1-5-4.78V8a5 5 0 0 1 4.78-5H26a5 5 0 0 1 5 4.78V20a5 5 0 0 1-4.78 5H21v2h2v2zm10-4h-6v2h6zm7-20H6a3 3 0 0 0-3 2.82V20a3 3 0 0 0 2.82 3H26a3 3 0 0 0 3-2.82V8a3 3 0 0 0-2.82-3z"></path></svg>
@@ -121,9 +128,9 @@ export default function AmenitiesModal({ isOpen, onClose }) {
                 </div>
               </div>
             </div>
-            <div className="_AmSection">
-              <h3 className="_AmSectionTitle">Family</h3>
-              <div className="_AmList">
+            <div className="_kxKLYi">
+              <h3>Family</h3>
+              <div>
                 <div className="_gmngIQ">
                   <span className="ico">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'currentColor' }}><path d="M3 3v4h26V3h2v18a5 5 0 0 1-4 4.9V30h-2v-4H7v4H5v-4.1a5 5 0 0 1-4-4.68V3zm6 6H7v15h2zm4 0h-2v15h2zm4 0h-2v15h2zm4 0h-2v15h2zm4 0h-2v15h2zM5 9H3v12a3 3 0 0 0 2 2.83zm24 0h-2v14.83a3 3 0 0 0 2-2.65V21z"></path></svg>
@@ -132,9 +139,9 @@ export default function AmenitiesModal({ isOpen, onClose }) {
                 </div>
               </div>
             </div>
-            <div className="_AmSection">
-              <h3 className="_AmSectionTitle">Heating and cooling</h3>
-              <div className="_AmList">
+            <div className="_kxKLYi">
+              <h3>Heating and cooling</h3>
+              <div>
                 <div className="_gmngIQ">
                   <span className="ico">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'currentColor' }}><path d="M17 1v4.03l4.03-2.32 1 1.73L17 7.34v6.93l6-3.47V5h2v4.65l3.49-2.02 1 1.74L26 11.38l4.03 2.33-1 1.73-5.03-2.9L18 16l6 3.46 5.03-2.9 1 1.73L26 20.62l3.49 2.01-1 1.74L25 22.35V27h-2v-5.8l-6-3.47v6.93l5.03 2.9-1 1.73L17 26.97V31h-2v-4.03l-4.03 2.32-1-1.73 5.03-2.9v-6.93L9 21.2V27H7v-4.65l-3.49 2.02-1-1.74L6 20.62l-4.03-2.33 1-1.73L8 19.46 14 16l-6-3.46-5.03 2.9-1-1.73L6 11.38 2.51 9.37l1-1.74L7 9.65V5h2v5.8l6 3.47V7.34l-5.03-2.9 1-1.73L15 5.03V1z"></path></svg>
@@ -149,9 +156,9 @@ export default function AmenitiesModal({ isOpen, onClose }) {
                 </div>
               </div>
             </div>
-            <div className="_AmSection">
-              <h3 className="_AmSectionTitle">Home safety</h3>
-              <div className="_AmList">
+            <div className="_kxKLYi">
+              <h3>Home safety</h3>
+              <div>
                 <div className="_gmngIQ">
                   <span className="ico">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'currentColor' }}><path d="M23 3a2 2 0 0 1 2 1.85v1.67l5-2v11.96l-5-2V16a2 2 0 0 1-1.85 2H16.9a5 5 0 0 1-3.98 3.92A5 5 0 0 1 8.22 26H4v4H2V20h2v4h4a3 3 0 0 0 2.87-2.13A5 5 0 0 1 7.1 18H4a2 2 0 0 1-2-1.85V5a2 2 0 0 1 1.85-2H4zM12 14a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm11-9H4v11h3.1a5 5 0 0 1 9.8 0H23zm5 2.48-3 1.2v3.64l3 1.2zM7 7a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"></path></svg>
@@ -172,9 +179,9 @@ export default function AmenitiesModal({ isOpen, onClose }) {
                 </div>
               </div>
             </div>
-            <div className="_AmSection">
-              <h3 className="_AmSectionTitle">Internet and office</h3>
-              <div className="_AmList">
+            <div className="_kxKLYi">
+              <h3>Internet and office</h3>
+              <div>
                 <div className="_gmngIQ">
                   <span className="ico">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'currentColor' }}><path d="M16 20.33a3.67 3.67 0 1 1 0 7.34 3.67 3.67 0 0 1 0-7.34zm0 2a1.67 1.67 0 1 0 0 3.34 1.67 1.67 0 0 0 0-3.34zM16 15a9 9 0 0 1 8.04 4.96l-1.51 1.51a7 7 0 0 0-13.06 0l-1.51-1.51A9 9 0 0 1 16 15zm0-5.33c4.98 0 9.37 2.54 11.94 6.4l-1.45 1.44a12.33 12.33 0 0 0-20.98 0l-1.45-1.45A14.32 14.32 0 0 1 16 9.66zm0-5.34c6.45 0 12.18 3.1 15.76 7.9l-1.43 1.44a17.64 17.64 0 0 0-28.66 0L.24 12.24c3.58-4.8 9.3-7.9 15.76-7.9z"></path></svg>
@@ -189,9 +196,9 @@ export default function AmenitiesModal({ isOpen, onClose }) {
                 </div>
               </div>
             </div>
-            <div className="_AmSection">
-              <h3 className="_AmSectionTitle">Kitchen and dining</h3>
-              <div className="_AmList">
+            <div className="_kxKLYi">
+              <h3>Kitchen and dining</h3>
+              <div>
                 <div className="_gmngIQ">
                   <span className="ico">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'currentColor' }}><path d="M26 1a5 5 0 0 1 5 5c0 6.39-1.6 13.19-4 14.7V31h-2V20.7c-2.36-1.48-3.94-8.07-4-14.36v-.56A5 5 0 0 1 26 1zm-9 0v18.12c2.32.55 4 3 4 5.88 0 3.27-2.18 6-5 6s-5-2.73-5-6c0-2.87 1.68-5.33 4-5.88V1zM2 1h1c4.47 0 6.93 6.37 7 18.5V21H4v10H2zm14 20c-1.6 0-3 1.75-3 4s1.4 4 3 4 3-1.75 3-4-1.4-4-3-4zM4 3.24V19h4l-.02-.96-.03-.95C7.67 9.16 6.24 4.62 4.22 3.36L4.1 3.3zm19 2.58v.49c.05 4.32 1.03 9.13 2 11.39V3.17a3 3 0 0 0-2 2.65zm4-2.65V17.7c.99-2.31 2-7.3 2-11.7a3 3 0 0 0-2-2.83z"></path></svg>
@@ -266,9 +273,9 @@ export default function AmenitiesModal({ isOpen, onClose }) {
                 </div>
               </div>
             </div>
-            <div className="_AmSection">
-              <h3 className="_AmSectionTitle">Location features</h3>
-              <div className="_AmList">
+            <div className="_kxKLYi">
+              <h3>Location features</h3>
+              <div>
                 <div className="_gmngIQ">
                   <span className="ico">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'currentColor' }}><path d="M25 1a2 2 0 0 1 2 1.85V29h2v2H3v-2h2V3a2 2 0 0 1 1.85-2H7zm0 2H7v26h18zm-3 12a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"></path></svg>
@@ -277,9 +284,9 @@ export default function AmenitiesModal({ isOpen, onClose }) {
                 </div>
               </div>
             </div>
-            <div className="_AmSection">
-              <h3 className="_AmSectionTitle">Outdoor</h3>
-              <div className="_AmList">
+            <div className="_kxKLYi">
+              <h3>Outdoor</h3>
+              <div>
                 <div className="_gmngIQ">
                   <span className="ico">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'currentColor' }}><path d="M16 1a5 5 0 0 1 5 5 5 5 0 0 1 0 10 5 5 0 0 1-4 4.9v4.29A9.04 9.04 0 0 1 23.95 22a8.94 8.94 0 0 1 3.74.81l.31.15v2.33A6.96 6.96 0 0 0 23.95 24a6.88 6.88 0 0 0-6.93 5.87l-.02.15v.1a1 1 0 0 1-.88.87L16 31a1 1 0 0 1-.97-.77l-.02-.12A6.95 6.95 0 0 0 7.97 24 6.96 6.96 0 0 0 4 25.23v-2.31a9.16 9.16 0 0 1 11 2.3V20.9a5 5 0 0 1-4-4.68V16h-.22a5 5 0 0 1 0-10H11v-.22A5 5 0 0 1 16 1zm2.86 14.1a4.98 4.98 0 0 1-5.72 0l-.07.23a3 3 0 1 0 5.85 0zM11 8a3 3 0 1 0 .67 5.93l.23-.07A4.98 4.98 0 0 1 11 11c0-1.06.33-2.05.9-2.86l-.23-.07A3.01 3.01 0 0 0 11 8zm10 0c-.23 0-.45.03-.67.07l-.23.07c.57.8.9 1.8.9 2.86a4.98 4.98 0 0 1-.9 2.86l.23.07A3 3 0 1 0 21 8zm-5 0a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm0-5a3 3 0 0 0-2.93 3.67l.07.23a4.98 4.98 0 0 1 5.72 0l.07-.23A3 3 0 0 0 16 3z"></path></svg>
@@ -294,9 +301,9 @@ export default function AmenitiesModal({ isOpen, onClose }) {
                 </div>
               </div>
             </div>
-            <div className="_AmSection">
-              <h3 className="_AmSectionTitle">Parking and facilities</h3>
-              <div className="_AmList">
+            <div className="_kxKLYi">
+              <h3>Parking and facilities</h3>
+              <div>
                 <div className="_gmngIQ">
                   <span className="ico">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'currentColor' }}><path d="M26 19a1 1 0 1 1-2 0 1 1 0 0 1 2 0zM7 18a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm20.7-5 .41 1.12A4.97 4.97 0 0 1 30 18v9a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2v-2H8v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9c0-1.57.75-2.96 1.89-3.88L4.3 13H2v-2h3v.15L6.82 6.3A2 2 0 0 1 8.69 5h14.62c.83 0 1.58.52 1.87 1.3L27 11.15V11h3v2h-2.3zM6 25H4v2h2v-2zm22 0h-2v2h2v-2zm0-2v-5a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v5h24zm-3-10h.56L23.3 7H8.69l-2.25 6H25zm-15 7h12v-2H10v2z"></path></svg>
@@ -323,9 +330,9 @@ export default function AmenitiesModal({ isOpen, onClose }) {
                 </div>
               </div>
             </div>
-            <div className="_AmSection">
-              <h3 className="_AmSectionTitle">Services</h3>
-              <div className="_AmList">
+            <div className="_kxKLYi">
+              <h3>Services</h3>
+              <div>
                 <div className="_gmngIQ">
                   <span className="ico">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'currentColor' }}><path d="M13.7 13.93a4 4 0 0 1 5.28.6l.29.37 4.77 6.75a4 4 0 0 1 .6 3.34 4 4 0 0 1-4.5 2.91l-.4-.08-3.48-.93a1 1 0 0 0-.52 0l-3.47.93a4 4 0 0 1-2.94-.35l-.4-.25a4 4 0 0 1-1.2-5.2l.23-.37 4.77-6.75a4 4 0 0 1 .96-.97zm3.75 1.9a2 2 0 0 0-2.98.08l-.1.14-4.84 6.86a2 2 0 0 0 2.05 3.02l.17-.04 4-1.07a1 1 0 0 1 .5 0l3.97 1.06.15.04a2 2 0 0 0 2.13-2.97l-4.95-7.01zM27 12a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM5 12a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm22 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5 14a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm6-10a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm10 0a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM11 6a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"></path></svg>
@@ -352,7 +359,6 @@ export default function AmenitiesModal({ isOpen, onClose }) {
                 </div>
               </div>
             </div>
-          </div>
         </div>
       </div>
     </div>

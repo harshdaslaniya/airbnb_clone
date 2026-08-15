@@ -3,7 +3,7 @@ import './ListingCalendar.css';
 
 export default function ListingCalendar() {
   return (
-    <div className="_QZaLue">
+    <div className="_QZaLuec">
       <div>
         <div className="_zAWnNQ">
           <div className="_JwWFHq">5 nights in Candolim</div>

@@ -32,7 +32,7 @@ export default function LightboxModal({ isOpen, imageIndex, onClose, onNavigate,
     >
       <header className="_LWXeEY">
         <button
-          className="_CscuGL _bNHEUf"
+          className="_CscuGL _bNHEUfr"
           type="button"
           aria-label="Show all photos"
           id="lbGrid"
@@ -48,15 +48,15 @@ export default function LightboxModal({ isOpen, imageIndex, onClose, onNavigate,
         <div className="_lVGbrm">
           <span className="_iRDAKc" id="lbCounter">{currentIndex + 1} of {images.length}</span>
           <button
-            className="lb-close _bNHEUf"
+            className="lb-close _bNHEUfr"
             type="button"
             aria-label="Close"
             id="lbClose"
             onClick={onClose}
           >
             <span>
-              <svg viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'none', stroke: 'currentColor', strokeWidth: 2, overflow: 'visible' }}>
-                <path d="M6 6l20 20M26 6 6 26" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+              <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLinecap: 'round', strokeLinejoin: 'round', overflow: 'visible' }}>
+                <path d="M6 6L26 26M26 6L6 26" />
               </svg>
             </span>
           </button>
@@ -64,7 +64,7 @@ export default function LightboxModal({ isOpen, imageIndex, onClose, onNavigate,
       </header>
 
       <button
-        className="_KNOVTi _VTIXSd _bNHEUf"
+        className="_KNOVTi _VTIXSd _bNHEUfr"
         type="button"
         aria-label="Previous"
         id="lbPrev"
@@ -72,18 +72,23 @@ export default function LightboxModal({ isOpen, imageIndex, onClose, onNavigate,
         onClick={() => onNavigate(currentIndex - 1)}
       >
         <span>
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'none', stroke: 'currentColor', strokeWidth: 4, overflow: 'visible' }}>
-            <path fill="none" d="M20 28 8.7 16.7a1 1 0 0 1 0-1.4L20 4" />
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'none', stroke: 'currentColor', strokeWidth: 4, strokeLinecap: 'round', strokeLinejoin: 'round', overflow: 'visible' }}>
+            <path d="M20 28 8.7 16.7a1 1 0 0 1 0-1.4L20 4" />
           </svg>
         </span>
       </button>
 
       <div className="_VPKRNC" id="lbStage">
-        <img src={currentImg.src} alt={currentImg.alt || listingData.title} />
+        <img
+          key={currentIndex}
+          className="_SSnzPz"
+          src={currentImg.src}
+          alt={currentImg.alt || listingData.title}
+        />
       </div>
 
       <button
-        className="_KNOVTi _VkQoEV _bNHEUf"
+        className="_KNOVTi _VkQoEV _bNHEUfr"
         type="button"
         aria-label="Next"
         id="lbNext"
@@ -91,8 +96,8 @@ export default function LightboxModal({ isOpen, imageIndex, onClose, onNavigate,
         onClick={() => onNavigate(currentIndex + 1)}
       >
         <span>
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'none', stroke: 'currentColor', strokeWidth: 4, overflow: 'visible' }}>
-            <path fill="none" d="m12 4 11.3 11.3a1 1 0 0 1 0 1.4L12 28" />
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'none', stroke: 'currentColor', strokeWidth: 4, strokeLinecap: 'round', strokeLinejoin: 'round', overflow: 'visible' }}>
+            <path d="m12 4 11.3 11.3a1 1 0 0 1 0 1.4L12 28" />
           </svg>
         </span>
       </button>

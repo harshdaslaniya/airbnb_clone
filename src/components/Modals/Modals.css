@@ -1,6 +1,6 @@
 /* Modals & Lightbox Component Styles - 100% matched to reference site */
 
-._bNHEUf {
+._bNHEUfr {
   width: 40px;
   height: 40px;
   border: none;
@@ -14,17 +14,37 @@
   color: var(--ink);
 }
 
-._bNHEUf span {
+html._lb-open {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+html._lb-open::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+  width: 0;
+  height: 0;
+}
+
+html._lb-open body {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+html._lb-open body::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+._bNHEUfr span {
   width: 18px;
   height: 18px;
   display: inline-block;
 }
 
-._bNHEUf:hover {
+._bNHEUfr:hover {
   background: var(--grey200);
 }
 
-._bNHEUf:active {
+._bNHEUfr:active {
   transform: scale(.9);
 }
 
@@ -126,7 +146,7 @@
   transform: scale(.99);
 }
 
-._gKVFNL ._tAbhrW {
+._gKVFNL ._tAbhrWe {
   font-size: 14px;
   color: var(--muted2);
 }
@@ -293,20 +313,51 @@
   object-fit: contain;
 }
 
+._VPKRNC img._SSnzPz {
+  animation: lbFade .3s ease;
+}
+
+@keyframes lbFade {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
 ._KNOVTi {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
   z-index: 3;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
   border: 1px solid #222222;
   background: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  color: var(--ink);
+  transition: background .16s, transform .08s;
 }
 
-._KNOVTi:hover {
+._KNOVTi span {
+  width: 17px;
+  height: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+._KNOVTi:hover:not(:disabled) {
   background: var(--grey100);
 }
 
-._KNOVTi:active {
+._KNOVTi:active:not(:disabled) {
   transform: translateY(-50%) scale(.92);
 }
 
@@ -318,12 +369,17 @@
   right: 20px;
 }
 
+._KNOVTi:disabled,
 ._KNOVTi[disabled] {
   opacity: .28;
   cursor: default;
   border-color: #ccc;
+  pointer-events: none;
+  background: #ffffff;
+  transform: translateY(-50%);
 }
 
+._KNOVTi:disabled:hover,
 ._KNOVTi[disabled]:hover {
   background: #ffffff;
 }

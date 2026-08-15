@@ -1,9 +1,9 @@
-._QZaLue {
-  padding: 32px 0;
+._QZaLueo {
+  padding: 32px 0 33px 0;
   border-top: 1px solid var(--line-soft);
 }
 
-._QZaLue:first-child {
+._QZaLueo:first-child {
   border-top: none;
 }
 
@@ -24,6 +24,7 @@
   width: 100%;
   aspect-ratio: 3/2;
   object-fit: cover;
+  object-position: center 48%;
   border-radius: 8px;
   border: 1px solid var(--card-border);
   display: block;
@@ -32,13 +33,13 @@
 ._nSlVqJ ._JwWFHq {
   font-size: 15px;
   font-weight: 500;
-  margin-top: 14px;
+  margin-top: 15px;
 }
 
 ._nSlVqJ ._joNbzi {
   font-size: 14px;
   color: var(--muted2);
-  margin-top: 2px;
+  margin-top: 4px;
 }
 
 @media (max-width: 743px) {

@@ -118,7 +118,7 @@ export default function ListingPage() {
 
   return (
     <div className="listing-page">
-      <StickyNav />
+      <StickyNav onShowToast={handleShowToast} />
       <Header />
       <div className="_zcNtKV">
         <ListingHeader onShowToast={handleShowToast} />
@@ -135,7 +135,7 @@ export default function ListingPage() {
             <Amenities />
             <ListingCalendar />
           </div>
-          <BookingCard />
+          <BookingCard onShowToast={handleShowToast} />
         </div>
 
         <div id="wideSections" className="_SPYgTj">

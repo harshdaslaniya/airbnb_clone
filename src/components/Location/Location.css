@@ -107,9 +107,17 @@
   background: var(--grey100);
 }
 
+._vPtpbJ span {
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 ._vPtpbJ svg {
-  width: 18px;
-  height: 18px;
+  width: 100%;
+  height: 100%;
   color: #222222;
 }
 
@@ -148,7 +156,7 @@
   cursor: pointer;
 }
 
-._yWwrkC ._VUbbfz {
+._yWwrkC ._VUbbfzo {
   width: 14px;
   height: 14px;
 }

@@ -45,7 +45,6 @@
   max-width: 420px;
   margin: 8px auto 0;
   line-height: 1.35;
-  color: var(--muted);
 }
 
 ._cOOOjN {
@@ -191,6 +190,8 @@
   height: 42px;
   border-radius: 50%;
   object-fit: cover;
+  display: block;
+  flex-shrink: 0;
 }
 
 ._VlFmUV {
@@ -202,16 +203,20 @@
   justify-content: center;
   font-size: 17px;
   font-weight: 500;
+  flex-shrink: 0;
 }
 
 ._OxFhJw ._ZWkpdw {
   font-size: 15px;
   font-weight: 500;
+  line-height: 1.43;
   color: var(--ink);
 }
 
 ._OxFhJw ._PjSQBI {
   font-size: 13px;
+  font-weight: 400;
+  line-height: 1.43;
   color: var(--muted2);
 }
 
@@ -220,17 +225,19 @@
   align-items: center;
   gap: 6px;
   font-size: 13px;
+  line-height: 1.43;
   margin-bottom: 6px;
   color: var(--ink);
 }
 
-._TjrxaG ._XJKtyD {
+._TjrxaG ._XJKtyD,
+._TjrxaG ._XJKtyDo {
   display: flex;
   gap: 1px;
   color: var(--ink);
 }
 
-._TjrxaG ._XJKtyD span {
+._TjrxaG ._XJKtyDo span {
   width: 10px;
   height: 10px;
   display: inline-block;
@@ -246,6 +253,7 @@
 ._CfRTjD._kfKUOt {
   display: -webkit-box;
   -webkit-line-clamp: 4;
+  line-clamp: 4;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
@@ -261,6 +269,30 @@
   color: var(--ink);
   cursor: pointer;
 }
+
+/* Specific Reviewer Card & Content Customization Classes */
+._content_amit {
+  transform: translateY(1px);
+}
+
+
+._name_samiksha,
+._name_vedant {
+  transform: translateY(1px);
+}
+
+._tenure_amit,
+._tenure_aheesh{
+  transform: translateY(1px);
+}
+
+._content_aheesh {
+  transform: translateY(1px);
+}
+._btn_aheesh{
+  transform: translateY(1px);
+}
+
 
 /* 5. Show All Reviews Button */
 ._XZuuKk {

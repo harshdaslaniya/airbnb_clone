@@ -1,5 +1,6 @@
 import React from 'react';
 import './HostProfile.css';
+import { hostProfile } from '../../data/listing';
 
 export default function HostProfile({ onShowToast }) {
   const handleMessageHost = () => {
@@ -16,47 +17,47 @@ export default function HostProfile({ onShowToast }) {
           <div className="_jdcHSj">
             <div className="_FtSmek">
               <div className="_ynznJE">
-                <img src="/assets/images/avatars/host.jpeg" alt="Mirashya Homes" />
+                <img src={hostProfile.avatar || '/assets/images/avatars/host.jpeg'} alt="" />
                 <span className="_LRcFYN" aria-label="Verified Host">
-                  <svg viewBox="0 0 32 32" style={{ display: 'block', height: '15px', width: '15px', fill: 'currentColor' }}>
-                    <path d="m16 0c8.837 0 16 7.163 16 16s-7.163 16-16 16-16-7.163-16-16 7.163-16 16-16zm-2.07 22.93 11.2-11.2-1.41-1.41-9.79 9.79-4.2-4.2-1.41 1.41z" />
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'currentColor' }}>
+                    <path d="M16 1a15 15 0 1 1 0 30 15 15 0 0 1 0-30zm0 2a13 13 0 1 0 0 26 13 13 0 0 0 0-26zm7 7.59L24.41 12 13.5 22.91 7.59 17 9 15.59l4.5 4.5z"></path>
                   </svg>
                 </span>
               </div>
-              <div className="_IPinhY">Mirashya Homes</div>
-              <div className="_kuaAPu">Host</div>
+              <div className="_IPinhY">{hostProfile.name || 'Mirashya Homes'}</div>
+              <div className="_kuaAPu">{hostProfile.badge || 'Host'}</div>
             </div>
             <div className="_MgwXXd">
               <div className="_uAiafM">
-                <div className="_NQUHke">1,463</div>
-                <div className="_tAbhrW">Reviews</div>
+                <div className="_NQUHkee">{hostProfile.stats?.reviews || '1,463'}</div>
+                <div className="_tAbhrWe">Reviews</div>
               </div>
               <div className="_uAiafM">
-                <div className="_NQUHke">4.68★</div>
-                <div className="_tAbhrW">Rating</div>
+                <div className="_NQUHkee">{hostProfile.stats?.rating || '4.68★'}</div>
+                <div className="_tAbhrWe">Rating</div>
               </div>
               <div className="_uAiafM">
-                <div className="_NQUHke">2</div>
-                <div className="_tAbhrW">Years hosting</div>
+                <div className="_NQUHkee">{hostProfile.stats?.yearsHosting || '2'}</div>
+                <div className="_tAbhrWe">Years hosting</div>
               </div>
             </div>
           </div>
           <div className="_CTUlZl">
             <div className="_mTFISQ">
               <span className="ico">
-                <svg viewBox="0 0 32 32" style={{ display: 'block', height: '24px', width: '24px', fill: 'currentColor' }}>
-                  <path d="M26 6H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2zm-6-2v2h-8V4h8z"/>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'currentColor' }}>
+                  <path d="M16 0c5.9 0 11 5.28 11 11 0 4.85-3.23 9.27-9.55 13.28l2.2 2.92a1.13 1.13 0 0 1-.9 1.8H17v3h-2v-3h-1.75a1.13 1.13 0 0 1-.9-1.8l2.14-2.86C8.2 20.92 5 16.46 5 11A11 11 0 0 1 16 0zm0 25.67L15 27h2zM16 2a9 9 0 0 0-9 9c0 4.6 2.72 8.43 8.3 11.5l.38.21.28.14.3-.19c5.62-3.53 8.48-7.24 8.72-11.12l.02-.27V11c0-4.64-4.21-9-9-9z"></path>
                 </svg>
               </span>
-              <span>My work: Hospitality</span>
+              Born in the 80s
             </div>
             <div className="_mTFISQ">
               <span className="ico">
-                <svg viewBox="0 0 32 32" style={{ display: 'block', height: '24px', width: '24px', fill: 'currentColor' }}>
-                  <path d="M16 2a14 14 0 1 0 14 14A14.016 14.016 0 0 0 16 2zm0 26a12 12 0 1 1 12-12 12.013 12.013 0 0 1-12 12z"/>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'currentColor' }}>
+                  <path d="m31.47 10.12-15-8a1 1 0 0 0-.94 0l-15 8a1 1 0 0 0 0 1.76L4 13.73V23a1 1 0 0 0 .52.88l11 6a1 1 0 0 0 .96 0l11-6A1 1 0 0 0 28 23v-9.27l2-1.06V23h2V11a1 1 0 0 0-.53-.88zM26 22.4l-10 5.45-10-5.45V14.8l9.53 5.08a1 1 0 0 0 .94 0L26 14.8v7.6zm-10-4.54L3.12 11 16 4.13 28.88 11 16 17.87z"></path>
                 </svg>
               </span>
-              <span>Speaks English, Hindi</span>
+              Where I went to school: NICMAR GOA
             </div>
           </div>
         </div>
@@ -64,52 +65,32 @@ export default function HostProfile({ onShowToast }) {
         <div>
           <div className="_xvXhkf">Co-Hosts</div>
           <div className="_eYdTlY">
-            <div className="_wnLgSM">
-              <img src="/assets/images/avatars/co1.jpg" alt="Sharath" />
-              <span>Sharath</span>
-            </div>
-            <div className="_wnLgSM">
-              <img src="/assets/images/avatars/co2.jpg" alt="Aman Dev Pahwa" />
-              <span>Aman Dev Pahwa</span>
-            </div>
-            <div className="_wnLgSM">
-              <img src="/assets/images/avatars/co3.jpg" alt="Maria Karen Priyanka" />
-              <span>Maria Karen Priyanka</span>
-            </div>
-            <div className="_wnLgSM">
-              <img src="/assets/images/avatars/rev5.jpeg" alt="Simran" />
-              <span>Simran</span>
-            </div>
-            <div className="_wnLgSM">
-              <img src="/assets/images/avatars/rev1.jpeg" alt="Pallavi" />
-              <span>Pallavi</span>
-            </div>
-            <div className="_wnLgSM">
-              <img src="/assets/images/avatars/rev2.jpeg" alt="Sanyukta" />
-              <span>Sanyukta</span>
-            </div>
-            <div className="_wnLgSM">
-              <div className="_vGeoQY">S</div>
-              <span>Shruti</span>
-            </div>
-            <div className="_wnLgSM">
-              <div className="_vGeoQY">A</div>
-              <span>Amisha</span>
-            </div>
+            {hostProfile.coHosts?.map((coHost, idx) => (
+              <div className="_wnLgSM" key={idx}>
+                {coHost.avatar ? (
+                  <img src={coHost.avatar} alt="" />
+                ) : (
+                  <div className="_vGeoQY" style={{ background: coHost.bg, color: coHost.color }}>
+                    {coHost.initial}
+                  </div>
+                )}
+                <span>{coHost.name}</span>
+              </div>
+            ))}
           </div>
           <div className="_vQegXe">Host details</div>
           <div className="_gOWKSk">
-            Response rate: 100%<br />
-            Responds within an hour
+            Response rate: {hostProfile.responseRate || '100%'}<br />
+            Responds {hostProfile.responseTime || 'within an hour'}
           </div>
           <button className="_egLfkO" onClick={handleMessageHost}>Message host</button>
           <div className="_ZOpPkY">
             <span className="ico">
-              <svg viewBox="0 0 32 32" style={{ display: 'block', height: '24px', width: '24px', fill: 'currentColor' }}>
-                <path d="M16 2a12 12 0 0 0-12 12c0 8.5 10.3 15.4 11.4 16.1a1 1 0 0 0 1.2 0C17.7 29.4 28 22.5 28 14A12 12 0 0 0 16 2zm0 18a6 6 0 1 1 6-6 6.007 6.007 0 0 1-6 6z"/>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: 'block', height: '100%', width: '100%', fill: 'currentColor' }}>
+                <path d="m16 .8.56.37C20.4 3.73 24.2 5 28 5h1v12.5C29 25.57 23.21 31 16 31S3 25.57 3 17.5V5h1c3.8 0 7.6-1.27 11.45-3.83L16 .8zm-1 3a22.2 22.2 0 0 1-9.65 3.15L5 6.97V17.5c0 6.56 4.35 11 10 11.46zm2 0v25.16c5.65-.47 10-4.9 10-11.46V6.97l-.35-.02A22.2 22.2 0 0 1 17 3.8z"></path>
               </svg>
             </span>
-            <span>To help protect your payment, always use Airbnb to send money and communicate with hosts.</span>
+            <span>{hostProfile.securityNotice || 'To help protect your payment, always use Airbnb to send money and communicate with hosts.'}</span>
           </div>
         </div>
       </div>

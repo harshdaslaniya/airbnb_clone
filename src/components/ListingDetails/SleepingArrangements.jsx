@@ -3,7 +3,7 @@ import './SleepingArrangements.css';
 
 export default function SleepingArrangements() {
   return (
-    <div className="_QZaLue">
+    <div className="_QZaLueo">
       <h2 className="_XZmvOH">Where you'll sleep</h2>
       <div className="_OaaNpZ">
         <div className="_nSlVqJ">

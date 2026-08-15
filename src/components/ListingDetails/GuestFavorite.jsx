@@ -51,7 +51,7 @@ export default function GuestFavorite() {
           </div>
         </div>
         <div className="_ZOPyus" />
-        <div className="_WpbHyo">
+        <div className="_WpbHyt">
           <div className="_NQUHke">{rating.reviewsCount}</div>
           <div className="_tAbhrW">Reviews</div>
         </div>
